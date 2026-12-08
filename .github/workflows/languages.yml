@@ -1,14 +1,12 @@
 name: Generate languages card
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
-
+  schedule:
+    - cron: "0 */12 * * *" # Jalan tiap 12 jam tepat di menit ke-0
   workflow_dispatch:
-
   push:
     branches:
-    - main
+      - main
 
 jobs:
   generate:
@@ -24,8 +22,7 @@ jobs:
           card: top-langs
           options: username=${{ github.repository_owner }}&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false
           path: dist/languages.svg
-          token: ${{ secrets.GITHUB_TOKEN }}
-
+          token: ${{ secrets.G_TOKEN }}
 
       - name: push languages.svg to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0

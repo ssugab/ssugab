@@ -1,4 +1,4 @@
-<h2 data-importer="text" align="left">Hi 👋! My name is Bagus and I'm a Fullstack Developer, from Indonesia</h2>
+<h2 data-importer="text" align="left">Hi 👋! My name is Bagus Satrio Wicaksono and I'm a Fullstack Developer and Cloud Enthusiast</h2>
 
 ###
 
