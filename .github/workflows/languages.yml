@@ -2,7 +2,7 @@ name: Generate languages card
 
 on:
   schedule:
-    - cron: "0 */12 * * *" # Jalan tiap 12 jam tepat di menit ke-0
+    - cron: "0 */12 * * *"
   workflow_dispatch:
   push:
     branches:
